@@ -1,6 +1,19 @@
 
 import streamlit as st
 
+st.sidebar.title("🥗 NutriCheck")
+
+menu = st.sidebar.radio(
+    "Menu Utama",
+    [
+        "Beranda",
+        "Kalkulator IMT",
+        "Edukasi Gizi",
+        "Riwayat",
+        "Tentang Aplikasi"
+    ]
+)
+
 st.set_page_config(
     page_title="NutriCheck",
     page_icon="🥗",
